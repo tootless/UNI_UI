@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory game</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <!-- template of card container -->
+    <div class="card" id="card-template">
+        <button class="card-btn" onclick="flipPicture()">
+            <img class="card-pic" src="../assets/qmark.jpg" alt="pic">
+        </button>
+    </div>
+    
+    <div id="game-grid">
+        <div id="card-container"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

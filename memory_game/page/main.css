@@ -1,0 +1,44 @@
+#card-container {
+    margin-top: 20px;
+    display: grid;
+    justify-content: center;
+    gap: 30px;
+    border: 2px solid green;
+}
+
+.card{
+    box-sizing: border-box;
+    border: 2px solid red;
+    width: 100%;
+    height: 130px;
+    overflow: hidden;
+}
+
+.card-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-btn{
+    width: 100%;
+    height: 100%;
+	background: none;
+	color: inherit;
+	border: none;
+	padding: 0;
+	font: inherit;
+	cursor: pointer;
+	outline: inherit;
+}
+
+/* cards / row based on level */
+
+.level-1 {
+    grid-template-columns: repeat(6, 130px);
+}
+
+.level-2 {
+    grid-template-columns: repeat(8, 130px);
+}
